@@ -1,0 +1,1 @@
+We know that write overrides the text, however, append does not
